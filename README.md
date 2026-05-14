@@ -1,3 +1,6 @@
+🚀 Spotify Clone Backend - Full-Stack Music Streaming API
+
+
 A scalable and production-focused backend system built to power modern music streaming applications with secure authentication, cloud media storage, and advanced music management.
 
 🧠 Backend Focus (My Contribution)
